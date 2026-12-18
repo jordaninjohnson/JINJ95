@@ -1,8 +1,8 @@
-# 🌐🚀 Jordan Johnson | IT Management & Network Engineering  
+# 🌐🚀 Jordan I Johnson | IT Management & Network Engineering  
 
 ## 👋 Welcome!  
 
-Hi, I'm **Jordan Johnson**, an **IT Management graduate student** passionate about **network engineering, cloud computing, and IT infrastructure**. I specialize in:  
+Hi, I'm **Jordan I Johnson**, a **graduate with a master’s degree in Information Technology Management** passionate about **network engineering, cloud computing, and IT infrastructure**. I specialize in:  
 
 - 🏗 **Enterprise Network Design** – VLANs, VPNs, Firewalls, TCP/IP, BGP, OSPF, EIGRP  
 - ☁️ **Cloud & Automation** – AWS, Infrastructure as Code, Terraform, Ansible  
